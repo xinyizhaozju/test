@@ -1,4 +1,4 @@
-:root {
+:root, body {
   --ink: #17362c;
   --ink-2: #24503f;
   --bg: #faf7f1;
@@ -15,18 +15,9 @@
   font-family: "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", "Source Han Sans SC", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.55; }
+body { margin: 0; font-family: inherit; background: var(--bg); color: var(--text); font-size: 14px; line-height: 1.55; }
 a { color: var(--accent); }
-.site-header { background: var(--ink); color: #f3efe4; padding: 14px 24px 0; position: sticky; top: 0; z-index: 20; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
-.brand-title { font-size: 20px; font-weight: 700; letter-spacing: .5px; }
-.brand-sub { font-size: 12px; opacity: .75; margin-top: 2px; }
-.nav { display: flex; gap: 4px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; }
-.nav a { color: #dfe9e2; text-decoration: none; padding: 9px 16px; border-radius: 8px 8px 0 0; white-space: nowrap; font-size: 14px; }
-.nav a:hover { background: var(--ink-2); }
-.nav a.active { background: var(--bg); color: var(--ink); font-weight: 600; }
-main { max-width: 1440px; margin: 0 auto; padding: 18px 24px 40px; }
 .loading { padding: 60px; text-align: center; color: var(--muted); }
-.site-footer { text-align: center; color: var(--muted); font-size: 12px; padding: 20px; border-top: 1px solid var(--line); }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 14px; }
 .card h3 { margin: 0 0 8px; font-size: 15px; color: var(--ink); }
 .card h2 { margin: 0 0 10px; font-size: 17px; color: var(--ink); }
@@ -90,10 +81,6 @@ td.num { font-variant-numeric: tabular-nums; }
   .kegg-cols { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 640px) {
-  .site-header { padding: 10px 12px 0; }
-  .brand-title { font-size: 16px; }
-  .brand-sub { display: none; }
-  main { padding: 12px 10px 30px; }
   .set-cards { grid-template-columns: minmax(0, 1fr); }
   .card { padding: 12px; }
   .gene-head .sym { font-size: 20px; }

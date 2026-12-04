@@ -1,6 +1,6 @@
 """Build all website data from the raw public files in data/raw.
 
-Outputs go to site/data/. Run: python3 pipeline/build_data.py
+Outputs go to web/public/data/. Run: python3 pipeline/build_data.py
 """
 import csv
 import gzip
@@ -17,7 +17,7 @@ from scipy import stats
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
-OUT = os.path.join(ROOT, "site", "data")
+OUT = os.environ.get("AD_OUT") or os.path.join(ROOT, "web", "public", "data")
 N_SHARDS = 128
 FDR_CUT, FCH_CUT = 0.05, 2.0
 os.makedirs(os.path.join(OUT, "genes"), exist_ok=True)

@@ -4,7 +4,7 @@ import fs from "fs";
 import path from "path";
 
 const BASE = process.argv[2] || "http://127.0.0.1:8080/";
-const SITE = path.resolve("../site/data");
+const SITE = path.resolve("../web/public/data");
 const VID = "/tmp/ad-videos";
 const DL = "/tmp/ad-downloads";
 fs.rmSync(VID, { recursive: true, force: true });

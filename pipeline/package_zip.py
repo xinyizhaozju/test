@@ -1,133 +1,111 @@
-"""Package the site into a zip that runs locally, either by opening index.html directly or via a start script.
+"""Package web/ as a ZIP that follows the 飞书妙搭「从 ZIP 文件导入」requirements.
 
-Output: dist/AD_skin_molecular_platform_<date>.zip
+- one top-level project folder containing package.json, src/, public/
+- React + Tailwind CSS (Vite), JavaScript
+- no node_modules, no dist/build output, no .env files
+- ZIP size must stay under 50 MB
+
+Output: dist/ad-skin-molecular-platform.zip
 """
-import json
 import os
-import shutil
 import time
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = os.path.join(ROOT, "site")
-NAME = "多中心不同年龄特应性皮炎皮肤精准分子平台"
+WEB = os.path.join(ROOT, "web")
+TOP = "ad-skin-molecular-platform"
 DIST = os.path.join(ROOT, "dist")
-STAMP = time.strftime("%Y%m%d")
-ZIP = os.path.join(DIST, f"AD_skin_molecular_platform_{STAMP}.zip")
-TOP = "AD_skin_molecular_platform"
+ZIP = os.path.join(DIST, f"{TOP}.zip")
+LIMIT = 50 * 1024 * 1024
 
-START_BAT = r"""@echo off
-chcp 65001 >nul
-cd /d "%~dp0site"
-echo 正在启动「多中心不同年龄特应性皮炎皮肤精准分子平台」 http://127.0.0.1:8080/
-start "" http://127.0.0.1:8080/
-where python >nul 2>nul && (python -m http.server 8080 --bind 127.0.0.1 & goto :eof)
-where py >nul 2>nul && (py -3 -m http.server 8080 --bind 127.0.0.1 & goto :eof)
-echo 未找到 Python，将直接打开离线页面。
-start "" "%~dp0site\index.html"
-pause
-"""
+EXCLUDE_DIRS = {"node_modules", "dist", "build", ".vite", ".git"}
+WEB_FILES = ["package.json", "package-lock.json", "index.html", "vite.config.js", "tailwind.config.js", "postcss.config.js"]
 
-START_SH = """#!/usr/bin/env bash
-# macOS / Linux: serve the site at http://127.0.0.1:8080/ ; falls back to opening index.html directly.
-cd "$(dirname "$0")/site"
-URL=http://127.0.0.1:${PORT:-8080}/
-if command -v python3 >/dev/null 2>&1; then
-  ( sleep 1; (command -v open >/dev/null && open "$URL") || (command -v xdg-open >/dev/null && xdg-open "$URL") ) >/dev/null 2>&1 &
-  echo "已启动：$URL  （Ctrl+C 退出）"
-  exec python3 -m http.server "${PORT:-8080}" --bind 127.0.0.1
-else
-  (command -v open >/dev/null && open index.html) || xdg-open index.html
-fi
-"""
+README = """# 多中心不同年龄特应性皮炎皮肤精准分子平台
 
-README = f"""{NAME}
-================================
+React + Tailwind CSS（Vite）前端项目，整合三项特应性皮炎（AD）皮肤转录组研究：
+Brunner 2018（GSE107361）、Luo 2024（GSE256050 + 14 份外部健康对照）、Renert-Yuval 2021（PMC9285652 补充表 E4）。
 
-本压缩包为完整网站，可离线使用，无需联网、无需安装依赖。
+## 运行
 
-一、打开方式（任选其一）
-1. 直接打开：解压后双击 site/index.html（Chrome / Edge / Firefox / Safari 均可）。
-2. 本地服务：Windows 双击「启动-Windows.bat」；macOS 双击「启动-macOS.command」；Linux 运行 ./start.sh。
-   浏览器访问 http://127.0.0.1:8080/ （需本机有 Python 3；没有则自动改为直接打开页面）。
+```bash
+npm install
+npm run dev       # 开发预览 http://localhost:5173/
+npm run build     # 生产构建，输出 dist/
+npm run preview   # 预览构建结果
+```
 
-二、目录
-- site/                网站本体（index.html、app.js、style.css、data/）
-  - site/data/*.json   原始结构化数据（服务器模式使用）
-  - site/data/*.js     同内容的离线数据（双击打开模式使用）
-- pipeline/            数据处理脚本（从公开文件重建 site/data）
-- data/                KEGG 中文通路名、原始文件下载清单
-- fetch_data.sh        重新下载全部原始公开文件（约 80 MB）
-- 验收报告.json        自动化验收结果（60/60 通过）
+无需环境变量，无需后端；全部数据为 `public/data/` 下的静态 JSON（基因数据按需分片加载）。
 
-三、数据说明
-- 三项主研究：Brunner 2018（GSE107361，108 份）、Luo 2024（GSE256050，29 份皮肤 + 14 份外部健康对照）、
-  Renert-Yuval 2021（PMC9285652 补充表 E4 汇总统计）。
-- 全部数值来自公开数据库与论文补充材料，未使用模拟数据。
-- Luo 合并外部对照的检验为跨研究探索性检验。
-- 文件来源、获取失败记录与处理方法见网站「数据与方法」页。
+## 目录
 
-四、重建数据（可选）
-  pip install -r requirements.txt
-  ./fetch_data.sh
-  python3 pipeline/build_data.py
-  python3 pipeline/manifest.py
+- `src/App.jsx`：页眉、导航、页脚（React + Tailwind）。
+- `src/platform.js`：五个页面（基因查询、关键基因集、通路富集、样本信息、数据与方法）的渲染、SVG 图表与 CSV 导出。
+- `src/legacy.css`：页面主体样式（深墨绿页眉、暖白背景、浅边框卡片）。
+- `public/data/`：由数据管线生成的数据（meta、index、keysets、kegg、samples、manifest、genes/0–127）。
+- `scripts/data-pipeline/`：可选的 Python 数据管线（从公开文件重建 `public/data/`），不参与前端构建：
+  ```bash
+  cd scripts/data-pipeline
+  pip install -r requirements.txt && ./fetch_data.sh
+  AD_OUT=../../public/data python3 pipeline/build_data.py && AD_OUT=../../public/data python3 pipeline/manifest.py
+  ```
+- `docs/acceptance_report.json`：自动化验收结果。
 
-打包日期：{time.strftime("%Y-%m-%d")}
+## 数据说明
+
+全部数值来自公开数据库与论文补充材料，未使用模拟数据。Luo 合并外部对照的检验为跨研究探索性检验。
+文件来源、获取失败记录与处理方法见网站「数据与方法」页。
 """
 
 
-def write_offline_js(stage_site):
-    """Write a .js twin for every data .json so index.html works under file://."""
-    data_dir = os.path.join(stage_site, "data")
-    n = 0
-    for dirpath, _, files in os.walk(data_dir):
-        for f in files:
-            if not f.endswith(".json"):
+def add_tree(z, src_dir, arc_dir):
+    for dirpath, dirnames, files in os.walk(src_dir):
+        dirnames[:] = sorted(d for d in dirnames if d not in EXCLUDE_DIRS)
+        for f in sorted(files):
+            if f.startswith(".env") or f == ".DS_Store" or f.endswith(".pyc"):
                 continue
             p = os.path.join(dirpath, f)
-            rel = os.path.relpath(p, stage_site).replace(os.sep, "/")
-            body = open(p, encoding="utf-8").read()
-            json.loads(body)
-            with open(p[:-5] + ".js", "w", encoding="utf-8") as fh:
-                fh.write(f"window.__AD_DATA=window.__AD_DATA||{{}};window.__AD_DATA[{json.dumps(rel)}]={body};\n")
-            n += 1
-    return n
+            add_file(z, p, f"{arc_dir}/{os.path.relpath(p, src_dir).replace(os.sep, '/')}")
+
+
+def add_file(z, path, arc, data=None):
+    info = zipfile.ZipInfo(f"{TOP}/{arc}", date_time=time.localtime()[:6])
+    info.compress_type = zipfile.ZIP_DEFLATED
+    info.flag_bits |= 0x800
+    info.external_attr = (0o755 if arc.endswith(".sh") else 0o644) << 16
+    z.writestr(info, data if data is not None else open(path, "rb").read())
 
 
 def main():
-    stage = os.path.join(DIST, TOP)
-    shutil.rmtree(stage, ignore_errors=True)
-    os.makedirs(stage)
-    shutil.copytree(SITE, os.path.join(stage, "site"), ignore=shutil.ignore_patterns("*.js.map"))
-    n = write_offline_js(os.path.join(stage, "site"))
-    shutil.copytree(os.path.join(ROOT, "pipeline"), os.path.join(stage, "pipeline"), ignore=shutil.ignore_patterns("__pycache__"))
-    os.makedirs(os.path.join(stage, "data"))
-    for f in ("kegg_pathway_zh.tsv", "urls.txt"):
-        shutil.copy(os.path.join(ROOT, "data", f), os.path.join(stage, "data", f))
-    for f in ("fetch_data.sh", "requirements.txt"):
-        shutil.copy(os.path.join(ROOT, f), os.path.join(stage, f))
-    report = os.path.join(ROOT, "tools", "acceptance_report.json")
-    if os.path.exists(report):
-        shutil.copy(report, os.path.join(stage, "验收报告.json"))
-    open(os.path.join(stage, "使用说明.txt"), "w", encoding="utf-8").write(README)
-    open(os.path.join(stage, "启动-Windows.bat"), "w", encoding="utf-8", newline="\r\n").write(START_BAT)
-    for f in ("start.sh", "启动-macOS.command"):
-        open(os.path.join(stage, f), "w", encoding="utf-8").write(START_SH)
-
+    os.makedirs(DIST, exist_ok=True)
     if os.path.exists(ZIP):
         os.remove(ZIP)
     with zipfile.ZipFile(ZIP, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-        for dirpath, _, files in os.walk(stage):
-            for f in sorted(files):
-                p = os.path.join(dirpath, f)
-                arc = os.path.relpath(p, DIST).replace(os.sep, "/")
-                info = zipfile.ZipInfo(arc, date_time=time.localtime(os.path.getmtime(p))[:6])
-                info.compress_type = zipfile.ZIP_DEFLATED
-                info.flag_bits |= 0x800  # UTF-8 file names
-                info.external_attr = ((0o755 if f.endswith((".sh", ".command")) else 0o644) << 16)
-                z.writestr(info, open(p, "rb").read())
-    print(f"离线数据脚本 {n} 个；压缩包 {ZIP}（{os.path.getsize(ZIP) / 1e6:.1f} MB）")
+        for f in WEB_FILES:
+            add_file(z, os.path.join(WEB, f), f)
+        add_tree(z, os.path.join(WEB, "src"), "src")
+        add_tree(z, os.path.join(WEB, "public"), "public")
+        add_file(z, None, "README.md", README.encode("utf-8"))
+        pipe = "scripts/data-pipeline"
+        for f in ("build_data.py", "manifest.py"):
+            add_file(z, os.path.join(ROOT, "pipeline", f), f"{pipe}/pipeline/{f}")
+        for f in ("kegg_pathway_zh.tsv", "urls.txt"):
+            add_file(z, os.path.join(ROOT, "data", f), f"{pipe}/data/{f}")
+        for f in ("fetch_data.sh", "requirements.txt"):
+            add_file(z, os.path.join(ROOT, f), f"{pipe}/{f}")
+        report = os.path.join(ROOT, "tools", "acceptance_report.json")
+        if os.path.exists(report):
+            add_file(z, report, "docs/acceptance_report.json")
+    size = os.path.getsize(ZIP)
+    with zipfile.ZipFile(ZIP) as z:
+        names = z.namelist()
+    tops = {n.split("/")[0] for n in names}
+    bad = [n for n in names if any(f"/{d}/" in n for d in EXCLUDE_DIRS) or "/.env" in n]
+    assert tops == {TOP}, tops
+    assert f"{TOP}/package.json" in names and any(n.startswith(f"{TOP}/src/") for n in names) and any(n.startswith(f"{TOP}/public/") for n in names)
+    assert not bad, bad[:5]
+    assert size < LIMIT, size
+    print(f"{ZIP}：{len(names)} 个文件，{size / 1e6:.1f} MB（上限 50 MB）")
 
 
 if __name__ == "__main__":

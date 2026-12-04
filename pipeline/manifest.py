@@ -39,5 +39,6 @@ for group, fname, url, note in FILES:
         out["files"].append({"group": group, "file": fname, "url": url, "ok": True, "bytes": os.path.getsize(path), "sha256": h[:16], "note": note})
     else:
         out["files"].append({"group": group, "file": fname, "url": url, "ok": False, "bytes": None, "sha256": "", "note": note})
-json.dump(out, open(os.path.join(ROOT, "site", "data", "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+OUT = os.environ.get("AD_OUT") or os.path.join(ROOT, "web", "public", "data")
+json.dump(out, open(os.path.join(OUT, "manifest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"{sum(f['ok'] for f in out['files'])}/{len(out['files'])} files present")
