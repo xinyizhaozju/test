@@ -1,0 +1,812 @@
+{
+ "deSpec": [
+  [
+   "Brunner",
+   "seg",
+   "child",
+   "LS-N",
+   19,
+   18
+  ],
+  [
+   "Brunner",
+   "seg",
+   "child",
+   "LS-NL",
+   19,
+   19
+  ],
+  [
+   "Brunner",
+   "seg",
+   "adult",
+   "LS-N",
+   20,
+   11
+  ],
+  [
+   "Brunner",
+   "seg",
+   "adult",
+   "LS-NL",
+   20,
+   21
+  ],
+  [
+   "Brunner",
+   "bin",
+   0,
+   "LS-N",
+   18,
+   17
+  ],
+  [
+   "Brunner",
+   "bin",
+   0,
+   "LS-NL",
+   18,
+   18
+  ],
+  [
+   "Brunner",
+   "bin",
+   11,
+   "LS-NL",
+   4,
+   4
+  ],
+  [
+   "Brunner",
+   "bin",
+   16,
+   "LS-NL",
+   3,
+   3
+  ],
+  [
+   "Brunner",
+   "bin",
+   19,
+   "LS-NL",
+   3,
+   3
+  ],
+  [
+   "Luo",
+   "seg",
+   "child",
+   "LS-N",
+   5,
+   4
+  ],
+  [
+   "Luo",
+   "seg",
+   "adult",
+   "LS-N",
+   18,
+   16
+  ],
+  [
+   "Luo",
+   "bin",
+   22,
+   "LS-N",
+   3,
+   4
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "0–5",
+   "LS-N",
+   17,
+   13
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "0–5",
+   "LS-NL",
+   17,
+   17
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "0–5",
+   "NL-N",
+   17,
+   13
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "6–11",
+   "LS-N",
+   10,
+   13
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "6–11",
+   "LS-NL",
+   10,
+   10
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "6–11",
+   "NL-N",
+   10,
+   13
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "12–17",
+   "LS-N",
+   14,
+   5
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "12–17",
+   "LS-NL",
+   14,
+   14
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "12–17",
+   "NL-N",
+   14,
+   5
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "≥18",
+   "LS-N",
+   13,
+   15
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "≥18",
+   "LS-NL",
+   13,
+   13
+  ],
+  [
+   "Renert-Yuval",
+   "ry",
+   "≥18",
+   "NL-N",
+   13,
+   15
+  ]
+ ],
+ "exprSpec": [
+  [
+   "Brunner",
+   "seg",
+   "child",
+   "N",
+   18
+  ],
+  [
+   "Brunner",
+   "seg",
+   "child",
+   "NL",
+   19
+  ],
+  [
+   "Brunner",
+   "seg",
+   "child",
+   "LS",
+   19
+  ],
+  [
+   "Brunner",
+   "seg",
+   "adult",
+   "N",
+   11
+  ],
+  [
+   "Brunner",
+   "seg",
+   "adult",
+   "NL",
+   21
+  ],
+  [
+   "Brunner",
+   "seg",
+   "adult",
+   "LS",
+   20
+  ],
+  [
+   "Brunner",
+   "bin",
+   0,
+   "N",
+   17
+  ],
+  [
+   "Brunner",
+   "bin",
+   0,
+   "NL",
+   18
+  ],
+  [
+   "Brunner",
+   "bin",
+   0,
+   "LS",
+   18
+  ],
+  [
+   "Brunner",
+   "bin",
+   1,
+   "N",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   1,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   1,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   6,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   6,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   10,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   10,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   11,
+   "NL",
+   4
+  ],
+  [
+   "Brunner",
+   "bin",
+   11,
+   "LS",
+   4
+  ],
+  [
+   "Brunner",
+   "bin",
+   12,
+   "N",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   12,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   12,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   13,
+   "N",
+   2
+  ],
+  [
+   "Brunner",
+   "bin",
+   13,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   13,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   14,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   14,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   15,
+   "N",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   15,
+   "NL",
+   2
+  ],
+  [
+   "Brunner",
+   "bin",
+   15,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   16,
+   "N",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   16,
+   "NL",
+   3
+  ],
+  [
+   "Brunner",
+   "bin",
+   16,
+   "LS",
+   3
+  ],
+  [
+   "Brunner",
+   "bin",
+   17,
+   "N",
+   2
+  ],
+  [
+   "Brunner",
+   "bin",
+   18,
+   "N",
+   3
+  ],
+  [
+   "Brunner",
+   "bin",
+   19,
+   "N",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   19,
+   "NL",
+   3
+  ],
+  [
+   "Brunner",
+   "bin",
+   19,
+   "LS",
+   3
+  ],
+  [
+   "Brunner",
+   "bin",
+   20,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   20,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   22,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   22,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   23,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   23,
+   "LS",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   24,
+   "NL",
+   1
+  ],
+  [
+   "Brunner",
+   "bin",
+   24,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "seg",
+   "child",
+   "N",
+   4
+  ],
+  [
+   "Luo",
+   "seg",
+   "child",
+   "LS",
+   5
+  ],
+  [
+   "Luo",
+   "seg",
+   "adult",
+   "N",
+   16
+  ],
+  [
+   "Luo",
+   "seg",
+   "adult",
+   "LS",
+   18
+  ],
+  [
+   "Luo",
+   "bin",
+   2,
+   "LS",
+   3
+  ],
+  [
+   "Luo",
+   "bin",
+   3,
+   "LS",
+   2
+  ],
+  [
+   "Luo",
+   "bin",
+   4,
+   "LS",
+   2
+  ],
+  [
+   "Luo",
+   "bin",
+   6,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   7,
+   "LS",
+   3
+  ],
+  [
+   "Luo",
+   "bin",
+   9,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   10,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   14,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   18,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   22,
+   "N",
+   4
+  ],
+  [
+   "Luo",
+   "bin",
+   22,
+   "LS",
+   3
+  ],
+  [
+   "Luo",
+   "bin",
+   23,
+   "LS",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   24,
+   "N",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   25,
+   "N",
+   1
+  ],
+  [
+   "Luo",
+   "bin",
+   26,
+   "LS",
+   2
+  ],
+  [
+   "Luo",
+   "bin",
+   28,
+   "LS",
+   2
+  ]
+ ],
+ "binLabels": {
+  "0": "0–<3",
+  "1": "3–<6",
+  "2": "6–<9",
+  "3": "9–<12",
+  "4": "12–<15",
+  "6": "18–<21",
+  "7": "21–<24",
+  "9": "27–<30",
+  "10": "30–<33",
+  "11": "33–<36",
+  "12": "36–<39",
+  "13": "39–<42",
+  "14": "42–<45",
+  "15": "45–<48",
+  "16": "48–<51",
+  "17": "51–<54",
+  "18": "54–<57",
+  "19": "57–<60",
+  "20": "60–<63",
+  "22": "66–<69",
+  "23": "69–<72",
+  "24": "72–<75",
+  "25": "75–<78",
+  "26": "78–<81",
+  "28": "84–<87"
+ },
+ "nShards": 128,
+ "thresholds": {
+  "fdr": 0.05,
+  "fch": 2.0
+ },
+ "counts": {
+  "universe": 24467,
+  "brunnerGenes": 20814,
+  "luoCommonGenes": 18753,
+  "ryGenes": 20264,
+  "testable": 18811,
+  "keggBackground": 7863,
+  "sets": {
+   "common": 531,
+   "child": 1582,
+   "adult": 693
+  },
+  "opposite": 14,
+  "luoGroups": {
+   "child_LS": 5,
+   "child_N": 4,
+   "adult_LS": 18,
+   "adult_N": 16
+  },
+  "brunnerGroups": {
+   "child_N": 18,
+   "child_NL": 19,
+   "child_LS": 19,
+   "adult_N": 11,
+   "adult_NL": 21,
+   "adult_LS": 20
+  },
+  "ryN": {
+   "Infant": [
+    17,
+    13
+   ],
+   "Child": [
+    10,
+    13
+   ],
+   "Adolescent": [
+    14,
+    5
+   ],
+   "Adult": [
+    13,
+    15
+   ]
+  },
+  "samples": {
+   "Brunner": 108,
+   "Luo": 29,
+   "GSE166861": 4,
+   "GSE54456": 10
+  }
+ },
+ "mapping": {
+  "Brunner": {
+   "probes_total": 42904,
+   "probes_single_gene": 42904,
+   "genes": 20814,
+   "how": {
+    "entrez": 41623,
+    "approved": 5,
+    "unmapped": 1203,
+    "previous": 65,
+    "alias": 6,
+    "approved_case": 2
+   }
+  },
+  "Luo": {
+   "approved": 28606,
+   "previous": 800,
+   "unmapped": 1065,
+   "alias": 24
+  },
+  "GSE166861": {
+   "approved": 22909,
+   "previous": 1600,
+   "unmapped": 1729,
+   "alias": 96
+  },
+  "GSE54456": {
+   "approved": 17938,
+   "alias": 161,
+   "previous": 2671,
+   "unmapped": 740
+  },
+  "Renert-Yuval": {
+   "approved": 18042,
+   "unmapped": 612,
+   "previous": 1597,
+   "alias": 45,
+   "approved_case": 1
+  }
+ },
+ "mirizioExcluded": [
+  [
+   "GSM5087006",
+   "HSK013 RNAlater"
+  ],
+  [
+   "GSM5087008",
+   "HSK015 RNAlater"
+  ]
+ ],
+ "keggUnmapped": 176,
+ "log": [
+  "读取 HGNC …",
+  "处理 Brunner GSE107361 …",
+  "  Brunner 表达矩阵 54675 探针 × 108 样本",
+  "  单基因探针 42904，折叠为 20814 个基因（每基因取平均表达最高的探针）",
+  "处理 Luo GSE256050 及外部健康对照 …",
+  "  Luo 矩阵 77 列，其中皮肤样本 29 列（已通过系列矩阵标题↔GSM 对应）",
+  "  HGNC 统一后基因数 Luo=30442，GSE166861=26262，GSE54456=21444；共同可匹配基因 18753",
+  "  Luo 年龄组样本数 {'child_LS': 5, 'child_N': 4, 'adult_LS': 18, 'adult_N': 16}",
+  "处理 Renert-Yuval 补充表 E4 …",
+  "  E4 共 20324 行，HGNC 统一后 20264 个基因",
+  "计算差异检验 …",
+  "基因全集 24467（Brunner 20814，Luo 共同基因 18753，Renert-Yuval 20264）",
+  "判定三个关键基因集 …",
+  "  基因集规模 common=531, child=1582, adult=693；儿童/成年方向相反 14",
+  "KEGG 富集 …",
+  "  KEGG 通路 373，有注释基因 9322；可检验背景 7863（18811 个可检验基因 ∩ KEGG）",
+  "  common: 集合内背景基因 275，检验通路 373，FDR<0.05 且命中≥3 的通路 5",
+  "  child: 集合内背景基因 729，检验通路 373，FDR<0.05 且命中≥3 的通路 7",
+  "  adult: 集合内背景基因 316，检验通路 373，FDR<0.05 且命中≥3 的通路 5",
+  "写出网站数据 …"
+ ],
+ "built": "2026-12-04 05:30:16 UTC",
+ "buildSeconds": 16.9
+}

@@ -1,0 +1,307 @@
+{
+ "at": "2026-12-04T06:24:02.948Z",
+ "passed": 60,
+ "total": 60,
+ "results": [
+  {
+   "name": "基因切换联动 → FLG",
+   "ok": true,
+   "detail": "页眉、证据卡、差异表、表达图、两张差异图、CSV 按钮均已更新"
+  },
+  {
+   "name": "基因切换联动 → IL13",
+   "ok": true,
+   "detail": "页眉、证据卡、差异表、表达图、两张差异图、CSV 按钮均已更新"
+  },
+  {
+   "name": "基因切换联动 → S100A9",
+   "ok": true,
+   "detail": "页眉、证据卡、差异表、表达图、两张差异图、CSV 按钮均已更新"
+  },
+  {
+   "name": "按别名检索（TARC → CCL17）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "按 Entrez ID 检索（6280 → S100A9）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "按 HGNC ID 检索（HGNC:3748 → FLG）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "按 Ensembl ID 检索（ENSG00000169194 → IL13）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "差异图「AD 病灶 − AD正常皮肤」存在（FLG）",
+   "ok": true,
+   "detail": "{\"c\":\"LS-NL\",\"pos\":1,\"neg\":5,\"red\":true,\"blue\":true}"
+  },
+  {
+   "name": "差异图「AD 病灶 − 健康皮肤」存在且负值为蓝柱（FLG）",
+   "ok": true,
+   "detail": "{\"c\":\"LS-N\",\"pos\":1,\"neg\":7,\"red\":true,\"blue\":true}"
+  },
+  {
+   "name": "悬停柱子显示数值",
+   "ok": true,
+   "detail": "Brunner · 成年（≥12 岁） / AD 病灶 − 健康皮肤 / FCH = -2.23 / P = 3.44e-4　FDR = 0.00183 / n = 20 / 11　本平台 Welch 检验+BH"
+  },
+  {
+   "name": "正值红柱悬停（S100A9，AD 病灶 − AD正常皮肤）",
+   "ok": true,
+   "detail": "Brunner · 儿童（0–<12 岁） / AD 病灶 − AD正常皮肤 / FCH = 4.09 / P = 8.06e-4　FDR = 0.0169 / n = 19 / 19　本平台 Welch 检验+BH"
+  },
+  {
+   "name": "三岁分箱模式切换",
+   "ok": true,
+   "detail": "表达点数 55"
+  },
+  {
+   "name": "单基因 CSV 下载（S100A9）",
+   "ok": true,
+   "detail": "S100A9_单基因_差异与表达.csv，89 行"
+  },
+  {
+   "name": "关键基因集卡片「common」数量与分页",
+   "ok": true,
+   "detail": "数量 531，第 1 / 27 页"
+  },
+  {
+   "name": "关键基因集下载「common」：UTF-8 CSV 每个基因一行",
+   "ok": true,
+   "detail": "关键基因集_儿童与成年共同集_531基因.csv；531 行 / 预期 531；唯一 531"
+  },
+  {
+   "name": "关键基因集下载「common」：列顺序（差异方向/FCH/P/FDR → 表达均值/样本数）",
+   "ok": true,
+   "detail": "差异列起于第 6 列，表达列起于第 102 列，共 231 列"
+  },
+  {
+   "name": "关键基因集卡片「child」数量与分页",
+   "ok": true,
+   "detail": "数量 1582，第 1 / 80 页"
+  },
+  {
+   "name": "关键基因集下载「child」：UTF-8 CSV 每个基因一行",
+   "ok": true,
+   "detail": "关键基因集_儿童特异候选_1582基因.csv；1582 行 / 预期 1582；唯一 1582"
+  },
+  {
+   "name": "关键基因集下载「child」：列顺序（差异方向/FCH/P/FDR → 表达均值/样本数）",
+   "ok": true,
+   "detail": "差异列起于第 6 列，表达列起于第 102 列，共 231 列"
+  },
+  {
+   "name": "关键基因集卡片「adult」数量与分页",
+   "ok": true,
+   "detail": "数量 693，第 1 / 35 页"
+  },
+  {
+   "name": "关键基因集下载「adult」：UTF-8 CSV 每个基因一行",
+   "ok": true,
+   "detail": "关键基因集_成年特异候选_693基因.csv；693 行 / 预期 693；唯一 693"
+  },
+  {
+   "name": "关键基因集下载「adult」：列顺序（差异方向/FCH/P/FDR → 表达均值/样本数）",
+   "ok": true,
+   "detail": "差异列起于第 6 列，表达列起于第 102 列，共 231 列"
+  },
+  {
+   "name": "三个集合各自独立下载",
+   "ok": true,
+   "detail": "关键基因集_儿童与成年共同集_531基因.csv | 关键基因集_儿童特异候选_1582基因.csv | 关键基因集_成年特异候选_693基因.csv"
+  },
+  {
+   "name": "名单翻页",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "点击集合基因回到基因查询",
+   "ok": true,
+   "detail": "ALDH6A1"
+  },
+  {
+   "name": "KEGG 默认阈值 FDR<0.05 且命中≥3",
+   "ok": true,
+   "detail": "页面 5,7,5 / 预期 5,7,5"
+  },
+  {
+   "name": "最低命中数改为 1 联动",
+   "ok": true,
+   "detail": "5,7,5"
+  },
+  {
+   "name": "指标切换为富集 P 值联动",
+   "ok": true,
+   "detail": "30,43,36"
+  },
+  {
+   "name": "P<0.05 下最低命中数改为 10 联动",
+   "ok": true,
+   "detail": "11,38,16"
+  },
+  {
+   "name": "阈值改为 P<0.01 联动",
+   "ok": true,
+   "detail": "14,17,13"
+  },
+  {
+   "name": "恢复默认阈值",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "中文检索「细胞因子」",
+   "ok": true,
+   "detail": "3,3,3"
+  },
+  {
+   "name": "中文检索「角化」",
+   "ok": true,
+   "detail": "1,1,1"
+  },
+  {
+   "name": "英文检索「jak-stat」",
+   "ok": true,
+   "detail": "1,1,1"
+  },
+  {
+   "name": "选中通路直接展开命中基因",
+   "ok": true,
+   "detail": "hsa04060 命中 33"
+  },
+  {
+   "name": "通路下载·本集合命中：UTF-8 CSV 每个基因一行",
+   "ok": true,
+   "detail": "KEGG_hsa04060_细胞因子-细胞因子受体相互作用_儿童与成年共同集命中_33基因.csv；33 行 / 预期 33；唯一 33"
+  },
+  {
+   "name": "通路下载·本集合命中：列顺序（差异方向/FCH/P/FDR → 表达均值/样本数）",
+   "ok": true,
+   "detail": "差异列起于第 11 列，表达列起于第 107 列，共 236 列"
+  },
+  {
+   "name": "通路下载·三集合命中并集：UTF-8 CSV 每个基因一行",
+   "ok": true,
+   "detail": "KEGG_hsa04060_细胞因子-细胞因子受体相互作用_三集合命中并集_94基因.csv；94 行 / 预期 94；唯一 94"
+  },
+  {
+   "name": "通路下载·三集合命中并集：列顺序（差异方向/FCH/P/FDR → 表达均值/样本数）",
+   "ok": true,
+   "detail": "差异列起于第 11 列，表达列起于第 107 列，共 236 列"
+  },
+  {
+   "name": "通路下载·全部注释基因：UTF-8 CSV 每个基因一行",
+   "ok": true,
+   "detail": "KEGG_hsa04060_细胞因子-细胞因子受体相互作用_全部注释基因_298基因.csv；298 行 / 预期 298；唯一 298"
+  },
+  {
+   "name": "通路下载·全部注释基因：列顺序（差异方向/FCH/P/FDR → 表达均值/样本数）",
+   "ok": true,
+   "detail": "差异列起于第 11 列，表达列起于第 107 列，共 236 列"
+  },
+  {
+   "name": "成年列通路展开",
+   "ok": true,
+   "detail": "hsa04060"
+  },
+  {
+   "name": "样本表全部",
+   "ok": true,
+   "detail": "159 行（108 Brunner + 43 Luo + 8 Renert-Yuval 汇总）"
+  },
+  {
+   "name": "筛选 Luo",
+   "ok": true,
+   "detail": "43 行（29 本队列 + 14 外部）"
+  },
+  {
+   "name": "筛选 Luo·儿童 = 5 病灶 + 4 健康",
+   "ok": true,
+   "detail": "9 行"
+  },
+  {
+   "name": "筛选 Luo·成年 = 18 病灶 + 16 健康",
+   "ok": true,
+   "detail": "34 行"
+  },
+  {
+   "name": "筛选 Brunner·三岁分箱 0–<3",
+   "ok": true,
+   "detail": "53 行"
+  },
+  {
+   "name": "筛选 Brunner·AD正常皮肤",
+   "ok": true,
+   "detail": "40 行"
+  },
+  {
+   "name": "桌面端无脚本错误",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "手机宽度：页面无整体横向溢出",
+   "ok": true,
+   "detail": "scrollWidth 390"
+  },
+  {
+   "name": "手机宽度：图表与证据卡单列排列",
+   "ok": true,
+   "detail": "{\"chartsBottom\":951.34375,\"evTop\":1854.15625,\"evW\":370}"
+  },
+  {
+   "name": "手机宽度：快捷示例切换基因",
+   "ok": true,
+   "detail": "IL13"
+  },
+  {
+   "name": "手机宽度：差异长表可横向滚动",
+   "ok": true,
+   "detail": "scrollWidth 833 > clientWidth 344"
+  },
+  {
+   "name": "手机宽度：差异表实际横向滚动",
+   "ok": true,
+   "detail": "scrollLeft 300"
+  },
+  {
+   "name": "手机宽度：单基因 CSV 下载",
+   "ok": true,
+   "detail": "IL13_单基因_差异与表达.csv"
+  },
+  {
+   "name": "手机宽度：切换集合并下载",
+   "ok": true,
+   "detail": "关键基因集_儿童特异候选_1582基因.csv"
+  },
+  {
+   "name": "手机宽度：KEGG 三列改为单列并可中文检索",
+   "ok": true,
+   "detail": "列左边界 10,10,10"
+  },
+  {
+   "name": "手机宽度：轻触通路展开命中基因",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "手机宽度：样本筛选",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "手机端无脚本错误",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

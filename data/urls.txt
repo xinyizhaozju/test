@@ -1,0 +1,13 @@
+GSE107361_series_matrix.txt.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE107nnn/GSE107361/matrix/GSE107361_series_matrix.txt.gz
+GPL570.annot.gz https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz
+GSE256050_series_matrix.txt.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256050/matrix/GSE256050_series_matrix.txt.gz
+GSE256050_Processed_data_files.txt.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256050/suppl/GSE256050_Processed_data_files.txt.gz
+Renert-Yuval_PMID33453290_SupplTableE4.xlsx https://pmc.ncbi.nlm.nih.gov/articles/instance/9285652/bin/NIHMS1814529-supplement-Renert-Yuval_PMID33453290_SupplTableE4.xlsx
+GSE166861_FPKM_normalized_data.csv.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE166nnn/GSE166861/suppl/GSE166861_FPKM_normalized_data.csv.gz
+GSE166861_series_matrix.txt.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE166nnn/GSE166861/matrix/GSE166861_series_matrix.txt.gz
+GSE54456_RPKM_samples.txt.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE54456/suppl/GSE54456_RPKM_samples.txt.gz
+GSE54456_series_matrix.txt.gz https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE54456/matrix/GSE54456_series_matrix.txt.gz
+hgnc_complete_set.txt https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+kegg_list_pathway_hsa.txt https://rest.kegg.jp/list/pathway/hsa
+kegg_link_pathway_hsa.txt https://rest.kegg.jp/link/pathway/hsa
+kegg_conv_ncbi_hsa.txt https://rest.kegg.jp/conv/ncbi-geneid/hsa

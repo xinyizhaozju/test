@@ -1,0 +1,152 @@
+{
+ "files": [
+  {
+   "group": "Brunner",
+   "file": "GSE107361_series_matrix.txt.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE107nnn/GSE107361/matrix/GSE107361_series_matrix.txt.gz",
+   "ok": true,
+   "bytes": 32003187,
+   "sha256": "137b88c0593aed07",
+   "note": "GC-RMA log₂ 表达 + 样本年龄/病灶标签"
+  },
+  {
+   "group": "Brunner",
+   "file": "GPL570.annot.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+   "ok": true,
+   "bytes": 8471521,
+   "sha256": "d7cd44352127b1e3",
+   "note": "探针 → 基因注释"
+  },
+  {
+   "group": "Luo",
+   "file": "GSE256050_series_matrix.txt.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256050/matrix/GSE256050_series_matrix.txt.gz",
+   "ok": true,
+   "bytes": 5108,
+   "sha256": "dded0eb371931c75",
+   "note": "样本标题 ↔ GSM 对应"
+  },
+  {
+   "group": "Luo",
+   "file": "GSE256050_Processed_data_files.txt.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE256nnn/GSE256050/suppl/GSE256050_Processed_data_files.txt.gz",
+   "ok": true,
+   "bytes": 8606748,
+   "sha256": "2d255c2d65a8aa5e",
+   "note": "RPKM 表达矩阵（77 列，取 29 份皮肤）"
+  },
+  {
+   "group": "Renert-Yuval",
+   "file": "Renert-Yuval_PMID33453290_SupplTableE4.xlsx",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/9285652/bin/NIHMS1814529-supplement-Renert-Yuval_PMID33453290_SupplTableE4.xlsx",
+   "ok": true,
+   "bytes": 12975626,
+   "sha256": "26b15720726bd9b0",
+   "note": "PMC 原链接返回 reCAPTCHA HTML 中间页，环境中也未找到随任务附上的工作簿；改从 Internet Archive 快照 web.archive.org/web/20240507071432id_/（同一 PMC 文件）获取原始字节，工作表 BigTab.Supp.table.csv"
+  },
+  {
+   "group": "Renert-Yuval",
+   "file": "PMC9285652.1.txt",
+   "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9285652.1/PMC9285652.1.txt",
+   "ok": true,
+   "bytes": 71704,
+   "sha256": "ae93adc4a8b4559d",
+   "note": "论文全文（PMC 开放数据桶），用于读取 Table I 各年龄组受试者数"
+  },
+  {
+   "group": "外部对照",
+   "file": "GSE166861_FPKM_normalized_data.csv.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE166nnn/GSE166861/suppl/GSE166861_FPKM_normalized_data.csv.gz",
+   "ok": true,
+   "bytes": 741057,
+   "sha256": "dcba978cc515d87e",
+   "note": "Mirizio 儿童健康皮肤 FPKM（取 4 份 FFPE）"
+  },
+  {
+   "group": "外部对照",
+   "file": "GSE166861_series_matrix.txt.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE166nnn/GSE166861/matrix/GSE166861_series_matrix.txt.gz",
+   "ok": true,
+   "bytes": 2398,
+   "sha256": "2f377e71e2032b4c",
+   "note": "核对 FFPE / RNAlater 记录"
+  },
+  {
+   "group": "外部对照",
+   "file": "GSE54456_RPKM_samples.txt.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE54456/suppl/GSE54456_RPKM_samples.txt.gz",
+   "ok": true,
+   "bytes": 8137881,
+   "sha256": "d33603a9b15136a9",
+   "note": "Li 成年正常皮肤 RPKM（取 10 份）"
+  },
+  {
+   "group": "外部对照",
+   "file": "GSE54456_series_matrix.txt.gz",
+   "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE54nnn/GSE54456/matrix/GSE54456_series_matrix.txt.gz",
+   "ok": true,
+   "bytes": 9619,
+   "sha256": "448078447d538a10",
+   "note": "核对列名 ↔ GSM 与 normal skin 标签"
+  },
+  {
+   "group": "注释",
+   "file": "hgnc_complete_set.txt",
+   "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+   "ok": true,
+   "bytes": 17062111,
+   "sha256": "93072525b78fe9af",
+   "note": "HGNC 基因符号统一"
+  },
+  {
+   "group": "注释",
+   "file": "kegg_list_pathway_hsa.txt",
+   "url": "https://rest.kegg.jp/list/pathway/hsa",
+   "ok": true,
+   "bytes": 22213,
+   "sha256": "9f7233e5aeb75087",
+   "note": "KEGG 人类通路清单"
+  },
+  {
+   "group": "注释",
+   "file": "kegg_link_pathway_hsa.txt",
+   "url": "https://rest.kegg.jp/link/pathway/hsa",
+   "ok": true,
+   "bytes": 935917,
+   "sha256": "18e0612ca926d9a8",
+   "note": "KEGG 基因 → 通路"
+  },
+  {
+   "group": "注释",
+   "file": "kegg_conv_ncbi_hsa.txt",
+   "url": "https://rest.kegg.jp/conv/ncbi-geneid/hsa",
+   "ok": true,
+   "bytes": 709166,
+   "sha256": "a364a1bc1af7e4df",
+   "note": "KEGG 基因 → Entrez ID"
+  }
+ ],
+ "failed": [
+  {
+   "file": "Renert-Yuval_PMID33453290_SupplTableE4.xlsx",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/9285652/bin/NIHMS1814529-supplement-Renert-Yuval_PMID33453290_SupplTableE4.xlsx",
+   "error": "HTTP 200 但 Content-Type text/html：Google reCAPTCHA 中间页（21,608 字节），已另存为 data/raw/E4_attempt1_pmc.html"
+  },
+  {
+   "file": "同上（www.ncbi.nlm.nih.gov/pmc 旧路径、无头浏览器）",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9285652/bin/…SupplTableE4.xlsx",
+   "error": "同样返回 reCAPTCHA HTML"
+  },
+  {
+   "file": "Europe PMC 补充文件 API",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9285652/supplementaryFiles",
+   "error": "错误：Article with id PMC9285652 is not open access one"
+  },
+  {
+   "file": "Europe PMC / ScienceDirect / JACI 文章页",
+   "url": "europepmc.org · sciencedirect.com · jacionline.org",
+   "error": "HTTP 403（Cloudflare“Just a moment…”或 ScienceDirect 拒绝）"
+  }
+ ]
+}
