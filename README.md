@@ -6,6 +6,7 @@ Chinese-language static research site that integrates three AD skin transcriptom
 
 ```bash
 ./start.sh            # serves site/ at http://127.0.0.1:8080/
+python3 pipeline/package_zip.py   # builds dist/*.zip that also opens offline via site/index.html
 ```
 
 `site/data/` is pre-built and committed, so the site runs without re-downloading anything.

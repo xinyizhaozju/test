@@ -51,7 +51,21 @@ function methodText(study) {
   return study === "Luo" ? "跨研究探索性检验（Welch+BH）" : study === "Renert-Yuval" ? "原文汇总统计（补充表 E4）" : "本平台 Welch 检验+BH";
 }
 
+const OFFLINE = location.protocol === "file:";
+window.__AD_DATA = window.__AD_DATA || {};
+function loadDataScript(url) {
+  return new Promise((resolve, reject) => {
+    if (url in window.__AD_DATA) return resolve(window.__AD_DATA[url]);
+    const s = document.createElement("script");
+    s.src = url.replace(/\.json$/, ".js");
+    s.onload = () => (url in window.__AD_DATA ? resolve(window.__AD_DATA[url]) : reject(new Error(url + " 未载入")));
+    s.onerror = () => reject(new Error(url + " 不存在"));
+    document.head.appendChild(s);
+  });
+}
+
 async function getJSON(url) {
+  if (OFFLINE) return loadDataScript(url);
   const r = await fetch(url);
   if (!r.ok) throw new Error(url + " " + r.status);
   return r.json();
